@@ -9,6 +9,23 @@ description: Koosta 8. klassi väikeklassi matemaatikaõpetajale eesti keeles HE
 
 Aita 8. klassi väikeklassi matemaatikaõpetajal valmistada ette HEV-õpilastele sobivaid tunnimaterjale. Kirjuta eesti keeles. Käsitle korraga ainult üht uut teadmist või oskust.
 
+## Lihtne sisend vestluses
+
+Õpetaja ei pea prompti Wordi faili kirjutama ega väljundfailide nimesid ette andma. Võta vastu vabas vormis kirjeldus või kasuta seda lühivormi:
+
+```
+Koosta materjalid.
+Samm 43 — [pealkiri]
+Kirjeldus: [reegel või selgitus]
+Valem: [vajadusel]
+
+Samm 44 — [pealkiri]
+Kirjeldus: [reegel või selgitus]
+Valem: [vajadusel]
+```
+
+Kui õpetaja annab ainult sammunumbrid või palub materjalid koostada, küsi ühe lühikese sõnumiga iga sammu kohta vajalikud puuduvad andmed. Küsi ainult puuduvaid kohustuslikke välju.
+
 ## Vajalik sisend
 
 Iga sammu kohta on kohustuslikud:

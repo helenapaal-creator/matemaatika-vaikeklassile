@@ -8,7 +8,7 @@ Küsi iga sammu kohta ainult seda kohustuslikku teavet, mis on puudu:
 - sammu kirjeldus;
 - valem, kui asjakohane.
 
-Õpetaja ei pea esitama näidisülesandeid. Kui lisatud on X.PNG/Y.PNG või muu PNG/JPG, kasuta seda vastava sammu ülesannete sisu ja struktuuri juhisena. Kui pilt on loetamatu, küsi konkreetse koha kohta.
+Õpetaja ei pea esitama näidisülesandeid ega kirjutama prompti Wordi. PNG/JPG-pildid on valikulised: õpetaja võib need vestlusse lisada või öelda „Pilte pole, koosta ülesanded ise.” Pildiga sisendis kasuta seda vastava sammu ülesannete sisu ja struktuuri juhisena. Pildita sisendis koosta ülesanded sammu kirjelduse järgi. Kui pilt on loetamatu, küsi konkreetse koha kohta.
 
 ## Kahe sammu väljund
 

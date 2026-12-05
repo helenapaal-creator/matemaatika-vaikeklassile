@@ -14,6 +14,18 @@ Lisa see juhis:
 
 ChatGPT saab juhiseid rakendada selles vestluses, kui ta pääseb avalikele GitHubi failidele ligi. See ei paigalda oskust püsivalt kasutaja kontole. Kui ChatGPT faile ei ava, laadi need GitHubist alla ja lisa vestlusse.
 
+## Lihtne viis õpetajal alustada
+
+Õpetaja ei pea prompti Wordis ette valmistama ega väljundfailide nimesid ette kirjutama. Vestluses piisab näiteks:
+
+> Koosta materjalid.  
+> 43 — Võrrandi põhiomadused: võrrandi pooli võib vahetada; mõlemale poolele võib liita või lahutada sama avaldise; mõlemat poolt võib korrutada või jagada sama nullist erineva arvuga.  
+> 44 — Kahe tundmatuga võrrandist muutuja avaldamine: jäta valitud muutuja vasakule poolele ja vii teised liikmed paremale.
+
+Pildid 43 ja 44 võib otse vestlusse lohistada või manusena lisada. Pildid on valikulised. Kui pilte pole, ütle lihtsalt: **„Pilte pole, koosta ülesanded ise.”** Oskus loob need sammu kirjelduse põhjal ega küsi pilti juurde, kui kirjeldusest piisab.
+
+Kui õpetaja kirjutab ainult „Koosta materjalid sammudele 43 ja 44”, küsib oskus puuduva numbri, pealkirja või kirjelduse kohta lühidalt. Väljundfailide nimesid pole vaja ise sisestada.
+
 ## Mida oskus teeb
 
 Oskus aitab 8. klassi matemaatika väikeklassi õpetajal luua eesti keeles HEV-õpilastele sobivaid tunnimaterjale. Korraga käsitletakse üht uut teadmist või oskust.
