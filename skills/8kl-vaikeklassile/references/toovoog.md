@@ -1,14 +1,17 @@
 # Töövoog ja sisend
 
-## Sisendi kontroll
+## Ükshaaval küsitav sisend
 
-Küsi iga sammu kohta ainult seda kohustuslikku teavet, mis on puudu:
-- sammunumber;
-- sammu nimi;
-- sammu kirjeldus;
-- valem, kui asjakohane.
+Kui õpetaja soovib materjale, kuid pole samme kirjeldanud, küsi ühe küsimusega korraga:
+1. sammunumber;
+2. sammu pealkiri;
+3. sammu kirjeldus;
+4. valemid/näited, mida kasutada (valikuline; õpetaja võib öelda „pole, koosta ise”);
+5. kas õpetaja lisab PNG/JPG näidispildi või koostab AI ülesanded ise.
 
-Õpetaja ei pea esitama näidisülesandeid ega kirjutama prompti Wordi. PNG/JPG-pildid on valikulised: õpetaja võib need vestlusse lisada või öelda „Pilte pole, koosta ülesanded ise.” Pildiga sisendis kasuta seda vastava sammu ülesannete sisu ja struktuuri juhisena. Pildita sisendis koosta ülesanded sammu kirjelduse järgi. Kui pilt on loetamatu, küsi konkreetse koha kohta.
+Pildi lisamise korral ütle õpetajale, et ta laadiks faili samasse vestlusse, ja oota selle saabumist. Pilt on valikuline. Pildita sisendis koosta ülesanded kirjelduse põhjal, kui kirjeldus on piisav. Kui samm on sisestatud, küsi, kas õpetaja soovib lisada veel ühe sammu. Kogu ühe komplekti jaoks üks või kaks sammu.
+
+Kui õpetaja annab alguses mitu vastust või täiskirjelduse, jäta need küsimused vahele ja küsi ainult järgmine puuduolev info. Ära küsi sama asja uuesti.
 
 ## Kahe sammu väljund
 

@@ -9,22 +9,21 @@ description: Koosta 8. klassi väikeklassi matemaatikaõpetajale eesti keeles HE
 
 Aita 8. klassi väikeklassi matemaatikaõpetajal valmistada ette HEV-õpilastele sobivaid tunnimaterjale. Kirjuta eesti keeles. Käsitle korraga ainult üht uut teadmist või oskust.
 
-## Lihtne sisend vestluses
+## Ükshaaval küsitav sisend
 
-Õpetaja ei pea prompti Wordi faili kirjutama ega väljundfailide nimesid ette andma. Võta vastu vabas vormis kirjeldus või kasuta seda lühivormi:
+Kui õpetaja alustab näiteks „Tahan tunnimaterjale luua” ega ole samme veel kirjeldanud, juhenda teda vestluses. Esita **ainult üks küsimus ühes sõnumis** ja oota vastust enne järgmise küsimuse esitamist. Küsi iga sammu kohta järgmises järjekorras:
 
-```
-Koosta materjalid.
-Samm 43 — [pealkiri]
-Kirjeldus: [reegel või selgitus]
-Valem: [vajadusel]
+1. „Mis on sammunumber?”
+2. „Mis on sammu pealkiri?”
+3. „Mida õpilane selle sammu järel oskab? Kirjelda uut teadmist või oskust.”
+4. „Kas on valemeid või näiteid, mida peaksin kindlasti kasutama? Kui pole, võin need ise koostada.”
+5. „Kas lisad ülesande näidispildi või koostan ülesanded kirjelduse põhjal?”
 
-Samm 44 — [pealkiri]
-Kirjeldus: [reegel või selgitus]
-Valem: [vajadusel]
-```
+Valemid ja näited on valikulised. Kui õpetaja ütleb „pole, koosta ise”, jätka ilma uue küsimuseta. Pilt on valikuline: kui õpetaja valib ülesannete ise koostamise, ära nõua faili. Kui õpetaja soovib pilti lisada, ütle, et ta lohistaks selle vestlusse, ning oota faili saabumist enne järgmise küsimuse esitamist. Kui sobiv pilt on juba manustatud, jäta pildiküsimus vahele; küsi ainult siis, kui pildi seos sammuga pole selge.
 
-Kui õpetaja annab ainult sammunumbrid või palub materjalid koostada, küsi ühe lühikese sõnumiga iga sammu kohta vajalikud puuduvad andmed. Küsi ainult puuduvaid kohustuslikke välju.
+Kui ühe sammu andmed on koos, küsi: „Kas soovid järgmise sammu lisada?” Kui jah, alusta sama järjekorda uuesti. Ühes komplektis käsitle üht või kaht sammu. Pärast teise sammu andmete kogumist lõpeta küsimine ja liigu väljundite ettevalmistamise juurde.
+
+Kui õpetaja sisestab mitu välja korraga või annab kohe kogu kirjelduse, märgi need vastatuks ja jätka järgmise puuduva küsimusega. Ära sunni teda juba antud infot kordama ega pea teda juhitud küsimusvoogu läbima, kui kogu vajalik sisend on olemas.
 
 ## Vajalik sisend
 

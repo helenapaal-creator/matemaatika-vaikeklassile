@@ -10,21 +10,29 @@ https://github.com/helenapaal-creator/matemaatika-vaikeklassile/blob/main/README
 
 Lisa see juhis:
 
-> Loe läbi README, seejärel ava ja loe oskuse SKILL.md, kõik viidatud juhendfailid ning templates-kaustas olevad DOCX-näidised. Rakenda neid selles vestluses oskusena „8. klassi väikeklassi matemaatika tunnimaterjalide koostaja”. Küsi ainult puuduvaid kohustuslikke sisendiandmeid. Enne materjalide tegemist kontrolli, kas vajalikud PNG/JPG-näidised ja PPTX-mall on vestluses lisatud.
+> Loe läbi README, seejärel ava ja loe oskuse SKILL.md, kõik viidatud juhendfailid ning templates-kaustas olevad DOCX-näidised. Rakenda neid selles vestluses oskusena „8. klassi väikeklassi matemaatika tunnimaterjalide koostaja”. Küsi puuduvaid andmeid ühe küsimuse kaupa ning jäta juba vastatud küsimused vahele. Enne materjalide tegemist kontrolli, kas vajalikud PNG/JPG-näidised ja PPTX-mall on vestluses lisatud.
 
 ChatGPT saab juhiseid rakendada selles vestluses, kui ta pääseb avalikele GitHubi failidele ligi. See ei paigalda oskust püsivalt kasutaja kontole. Kui ChatGPT faile ei ava, laadi need GitHubist alla ja lisa vestlusse.
 
 ## Lihtne viis õpetajal alustada
 
-Õpetaja ei pea prompti Wordis ette valmistama ega väljundfailide nimesid ette kirjutama. Vestluses piisab näiteks:
+Õpetaja ei pea prompti Wordis ette valmistama ega väljundfailide nimesid ette kirjutama. Vestluses piisab, kui alustada: **„Tahan tunnimaterjale luua.”**
 
+Kui sammude andmeid pole veel antud, küsib oskus ühe küsimuse korraga järgmises järjekorras:
+1. Mis on sammunumber?
+2. Mis on sammu pealkiri?
+3. Mida õpilane selle sammu järel oskab?
+4. Kas on valemeid või näiteid, mida kindlasti kasutada? Kui pole, võib õpetaja öelda „pole, koosta ise”.
+5. Kas õpetaja lisab ülesande näidispildi, või koostab oskus ülesanded kirjelduse põhjal?
+
+Pilt on valikuline. PNG/JPG-faili võib vastava küsimuse peale otse vestlusse lohistada. Pildita variandi jaoks piisab vastusest: **„Pilte pole, koosta ise.”** Kui samm on sisestatud, küsib oskus, kas lisada järgmine samm. Ühes materjalikomplektis on üks või kaks sammu.
+
+Õpetaja võib soovi korral kõik sammud ja andmed ka kohe ühes sõnumis kirjutada. Siis jätab oskus juba antud küsimused vahele ja küsib ainult puuduva info.
+
+Näiteks:
 > Koosta materjalid.  
 > 43 — Võrrandi põhiomadused: võrrandi pooli võib vahetada; mõlemale poolele võib liita või lahutada sama avaldise; mõlemat poolt võib korrutada või jagada sama nullist erineva arvuga.  
 > 44 — Kahe tundmatuga võrrandist muutuja avaldamine: jäta valitud muutuja vasakule poolele ja vii teised liikmed paremale.
-
-Pildid 43 ja 44 võib otse vestlusse lohistada või manusena lisada. Pildid on valikulised. Kui pilte pole, ütle lihtsalt: **„Pilte pole, koosta ülesanded ise.”** Oskus loob need sammu kirjelduse põhjal ega küsi pilti juurde, kui kirjeldusest piisab.
-
-Kui õpetaja kirjutab ainult „Koosta materjalid sammudele 43 ja 44”, küsib oskus puuduva numbri, pealkirja või kirjelduse kohta lühidalt. Väljundfailide nimesid pole vaja ise sisestada.
 
 ## Mida oskus teeb
 
