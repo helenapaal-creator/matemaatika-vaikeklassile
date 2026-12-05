@@ -4,7 +4,7 @@ Avalik hoidla sisaldab korduskasutatava ChatGPT oskuse juhiseid ning olemasoleva
 
 ## Tutvustus
 
-**Matemaatika abi** on ChatGPT-s kasutatav GPT-agent ehk oskus, mis aitab III kooliastme matemaatikaõpetajal koostada eeskätt 8. klassi väikeklassi ja HEV-õpilaste jaoks selgeid ning jõukohaseid õppematerjale. See toetab ühe uue matemaatilise teadmise või oskuse õpetamist korraga ning aitab luua teema selgitamiseks ja harjutamiseks vajalikke töölehti. Materjalid on üles ehitatud nummerdatud sammudena, mis aitavad hoida tunnitegevuse rahuliku ja järjepidevana ning täiendavad õpilase õpimappi. Kui varem õpitud lahendusvõte või valem ununeb, saab õpilane õpetaja suunamisel pöörduda tagasi vastava sammu juurde.
+**Matemaatika abi** on ChatGPT-s rakendatav oskus ehk korduvkasutatav juhiste ja töövoo komplekt, mis suunab ChatGPT-d ja aitab III kooliastme matemaatikaõpetajal koostada eeskätt 8. klassi väikeklassi ja HEV-õpilaste jaoks selgeid ning jõukohaseid õppematerjale. See toetab ühe uue matemaatilise teadmise või oskuse õpetamist korraga ning aitab luua teema selgitamiseks ja harjutamiseks vajalikke töölehti. Materjalid on üles ehitatud nummerdatud sammudena, mis aitavad hoida tunnitegevuse rahuliku ja järjepidevana ning täiendavad õpilase õpimappi. Kui varem õpitud lahendusvõte või valem ununeb, saab õpilane õpetaja suunamisel pöörduda tagasi vastava sammu juurde.
 
 Õpetaja annab sammu kohta numbri, pealkirja ja kirjelduse. Agent küsib puuduva teabe lihtsate küsimustega, üks korraga. Valemid, näited ja ülesande näidispilt on valikulised: õpetaja võib need lisada või paluda agendil ülesanded ise koostada. Õpetaja juhib teema sisu ja otsustab, kas lisada materjalikomplekti teine samm.
 
