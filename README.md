@@ -8,6 +8,16 @@ Avalik hoidla sisaldab korduskasutatava ChatGPT oskuse juhiseid ning olemasoleva
 
 Õpetaja annab sammu kohta numbri, pealkirja ja kirjelduse. Agent küsib puuduva teabe lihtsate küsimustega, üks korraga. Valemid, näited ja ülesande näidispilt on valikulised: õpetaja võib need lisada või paluda agendil ülesanded ise koostada. Õpetaja juhib teema sisu ja otsustab, kas lisada materjalikomplekti teine samm.
 
+### Näidisprompt
+
+Vestluse alustamiseks sobib järgmine viip:
+
+```text
+Loe läbi [README](https://github.com/helenapaal-creator/matemaatika-vaikeklassile/blob/main/README.md) ja seal viidatud oskuse juhised. Rakenda neid selles vestluses.
+
+**Tahan tunnimaterjale luua.**
+```
+
 
 ## Jaga teise ChatGPT kasutajaga
 
