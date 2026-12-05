@@ -2,6 +2,13 @@
 
 Avalik hoidla sisaldab korduskasutatava ChatGPT oskuse juhiseid ning olemasolevaid DOCX-näidiseid. Oskuse nimi on **8. klassi väikeklassi matemaatika tunnimaterjalide koostaja**.
 
+## Tutvustus
+
+**Matemaatika abi** on ChatGPT-s kasutatav GPT-agent ehk oskus, mis aitab III kooliastme matemaatikaõpetajal koostada eeskätt 8. klassi väikeklassi ja HEV-õpilaste jaoks selgeid ning jõukohaseid õppematerjale. See toetab ühe uue matemaatilise teadmise või oskuse õpetamist korraga ning aitab luua teema selgitamiseks ja harjutamiseks vajalikke töölehti. Materjalid on üles ehitatud nummerdatud sammudena, mis aitavad hoida tunnitegevuse rahuliku ja järjepidevana ning täiendavad õpilase õpimappi. Kui varem õpitud lahendusvõte või valem ununeb, saab õpilane õpetaja suunamisel pöörduda tagasi vastava sammu juurde.
+
+Õpetaja annab sammu kohta numbri, pealkirja ja kirjelduse. Agent küsib puuduva teabe lihtsate küsimustega, üks korraga. Valemid, näited ja ülesande näidispilt on valikulised: õpetaja võib need lisada või paluda agendil ülesanded ise koostada. Õpetaja juhib teema sisu ja otsustab, kas lisada materjalikomplekti teine samm.
+
+
 ## Jaga teise ChatGPT kasutajaga
 
 Jaga seda README aadressi:
@@ -14,7 +21,7 @@ Lisa see juhis:
 
 ChatGPT saab juhiseid rakendada selles vestluses, kui ta pääseb avalikele GitHubi failidele ligi. See ei paigalda oskust püsivalt kasutaja kontole. Kui ChatGPT faile ei ava, laadi need GitHubist alla ja lisa vestlusse.
 
-## Lihtne viis õpetajal alustada
+## Kuidas sisendit anda
 
 Õpetaja ei pea prompti Wordis ette valmistama ega väljundfailide nimesid ette kirjutama. Vestluses piisab, kui alustada: **„Tahan tunnimaterjale luua.”**
 
@@ -34,19 +41,17 @@ Näiteks:
 > 43 — Võrrandi põhiomadused: võrrandi pooli võib vahetada; mõlemale poolele võib liita või lahutada sama avaldise; mõlemat poolt võib korrutada või jagada sama nullist erineva arvuga.  
 > 44 — Kahe tundmatuga võrrandist muutuja avaldamine: jäta valitud muutuja vasakule poolele ja vii teised liikmed paremale.
 
-## Mida oskus teeb
+## Väljundid ühe sammu kohta
 
-Oskus aitab 8. klassi matemaatika väikeklassi õpetajal luua eesti keeles HEV-õpilastele sobivaid tunnimaterjale. Korraga käsitletakse üht uut teadmist või oskust.
+Iga õpisamm kirjeldab sammunumbri, pealkirja ja oskuse, mida õpilane harjutab. Vajaduse korral lisanduvad valemid või näited; ülesannete näidispildi võib õpetaja lisada soovi korral. Ühe sammu kohta loob oskus kolm Wordi faili:
 
-Kahe sammu X ja Y puhul on väljund viis faili:
+| Fail | Sisu |
+|---|---|
+| `VAJA_TEADA_samm_nr_X.docx` | Ühepoolne A4 teoorialeht. Sellel on sammu number ja pealkiri, õpitava oskuse kirjeldus ning asjakohased valemid ja juhised. |
+| `Harjutusülesanded_samm_X.docx` | Õpilase kahepoolne A4 harjutusleht ülesannetega, mis lähtuvad sammu kirjeldusest ja liiguvad lihtsamast keerukamani. Ülesannete arv ei ole ette määratud. |
+| `Harjutusülesanded_samm_X_VASTUSTEGA.docx` | Õpetaja variant samade ülesannete, järjestuse ja paigutusega. Vastused ning lahendused on sinisega. |
 
-1. `VAJA_TEADA_sammud_nr_X_ja_Y.docx`
-2. `Harjutusülesanded_samm_X.docx`
-3. `Harjutusülesanded_samm_X_VASTUSTEGA.docx`
-4. `Harjutusülesanded_samm_Y.docx`
-5. `Harjutusülesanded_samm_Y_VASTUSTEGA.docx`
-
-Ühe sammu korral tehakse üks teoorialeht, üks harjutusleht ja vastustega õpetajaleht. Kahe sammu korral tehakse üks teoorialeht ning kummagi sammu kohta õpilase harjutusleht ja vastustega õpetajaleht. Ülesannete arv ja jaotus järgivad lähtepilti; kindlat ülesannete arvu ei eeldata.
+Kahe sammu korral luuakse üks teoorialeht mõlema sammu kohta ning kummagi sammu jaoks õpilase harjutusleht ja vastustega õpetajaleht – kokku viis faili. Slaidid ei kuulu väljundisse.
 
 ## Oskuse ja juhendfailid
 

@@ -1,6 +1,6 @@
 ---
 name: 8kl-vaikeklassile
-description: Koosta 8. klassi väikeklassi matemaatikaõpetajale eesti keeles HEV-õpilaste tunnimaterjale, järgides DOCX- ja PPTX-malle ning kasutaja ülesande- ja kujundusnäidiseid.
+description: Koosta 8. klassi väikeklassi matemaatikaõpetajale eesti keeles HEV-õpilaste tunnimaterjale, kasutades DOCX-näidiseid ning õpetaja ülesande- ja kujundusnäidiseid.
 ---
 
 # 8. klassi väikeklassi matemaatika tunnimaterjalide koostaja
