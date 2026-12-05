@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/helenapaal-creator/matemaatika-vaikeklassile/m
 
 ## Alustamiseks vajalik sisend
 
-Palju õpetajal esitada:
+Palub õpetajal esitada:
 
 - sammunumber;
 - sammu pealkiri;
