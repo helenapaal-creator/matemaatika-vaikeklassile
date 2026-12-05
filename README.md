@@ -1,71 +1,55 @@
-# 8. klassi väikeklassi matemaatikaoskuse kasutamine ChatGPT-s
+# 8. klassi väikeklassi matemaatika tunnimaterjalide koostaja
 
-See hoidla sisaldab korduvkasutatavat ChatGPT oskust õpetajale, kes valmistab ette 8. klassi väikeklassi rutiinse matemaatikatunni materjale.
+Avalik hoidla sisaldab korduskasutatava ChatGPT oskuse juhiseid ning olemasolevaid DOCX-näidiseid. Oskuse nimi on **8. klassi väikeklassi matemaatika tunnimaterjalide koostaja**.
 
-## Mida oskus teeb
-
-Õpetaja annab iga uue matemaatikaoskuse kohta sammunumbri, pealkirja ja selgituse. Oskus koostab tavaliselt viis Wordi faili:
-
-1. ühe A4 teoorialehe mõlema sammu kohta;
-2. esimese sammu kahepoolse ülesannetelehe ja siniste vastustega õpetajavariandi;
-3. teise sammu kahepoolse ülesannetelehe ja siniste vastustega õpetajavariandi.
-
-Igal ülesannetelehel on 16 ülesannet ühes veerus. Kui õpetaja lisab JPG-näidise, lähtub oskus sellest; muul juhul loob sobiva raskusastmega ülesanded ise. Teoorialeht jätab iga sammu juurde ruumi õpetaja 3–4 näite jaoks.
-
-## ChatGPT-le antav link ja käsk
+## Jaga teise ChatGPT kasutajaga
 
 Jaga seda README aadressi:
 
 https://github.com/helenapaal-creator/matemaatika-vaikeklassile/blob/main/README.md
 
-Palu teisel ChatGPT-l:
+Lisa see juhis:
 
-> Loe läbi see README. Ava ja loe loetletud SKILL.md ning kõik seal viidatud juhend- ja näidisfailid. Kasuta neid selles vestluses oskusena „8. klassi väikeklassi matemaatikaoskuse õpetaja abimees”. Kui sa ei saa mõnd faili avada, ütle täpselt, millist faili on vaja lisada.
+> Loe läbi README, seejärel ava ja loe oskuse SKILL.md, kõik viidatud juhendfailid ning templates-kaustas olevad DOCX-näidised. Rakenda neid selles vestluses oskusena „8. klassi väikeklassi matemaatika tunnimaterjalide koostaja”. Küsi ainult puuduvaid kohustuslikke sisendiandmeid. Enne materjalide tegemist kontrolli, kas vajalikud PNG/JPG-näidised ja PPTX-mall on vestluses lisatud.
 
-Oskuse põhijuhis asub failis [SKILL.md](skills/8kl-vaikeklassile/SKILL.md). Täiendavad pedagoogilised ja vormistusjuhised ning sisendi näidis on allpool. ChatGPT võib avaliku hoidla faile lugeda ainult siis, kui tal on selles vestluses veebilehtede või GitHubi sisu avamise võimalus. README link aitab tal failid üles leida, kuid ei paigalda oskust püsivalt. Püsivaks kasutuseks lisa oskus ChatGPT oskuste jaotisesse, kui see võimalus on sinu kontol saadaval.
+ChatGPT saab juhiseid rakendada selles vestluses, kui ta pääseb avalikele GitHubi failidele ligi. See ei paigalda oskust püsivalt kasutaja kontole. Kui ChatGPT faile ei ava, laadi need GitHubist alla ja lisa vestlusse.
 
-## Oskuse failid
+## Mida oskus teeb
 
-| Fail | Sisu |
-|---|---|
-| [SKILL.md](skills/8kl-vaikeklassile/SKILL.md) | Oskuse käivitamise tingimused, vestlusvoog ja põhikäitumine |
-| [Pedagoogika ja väljundi nõuded](skills/8kl-vaikeklassile/references/pedagoogika-ja-valjundi-nouded.md) | Õppija toetamine, materjalide sisu ja vormistus |
-| [Töövoog ja failinimed](skills/8kl-vaikeklassile/references/toovoog-ja-failinimed.md) | Viie faili loomise reeglid ja nimetamine |
-| [Sisendi näidis](examples/sample_input.json) | Näidis ühe sammu ja 16 ülesandega |
-| [Wordi loomise skript](scripts/generate_materials.py) | Valikulise Python-skripti abil saab sisendandmetest luua DOCX-failid |
-| [Python sõltuvused](requirements.txt) | Skripti DOCX-i loomise sõltuvus |
+Oskus aitab 8. klassi matemaatika väikeklassi õpetajal luua eesti keeles HEV-õpilastele sobivaid tunnimaterjale. Korraga käsitletakse üht uut teadmist või oskust.
 
-Raw-failide URL-ide baas on:
+Kahe sammu X ja Y puhul on väljund kuus faili:
 
-https://raw.githubusercontent.com/helenapaal-creator/matemaatika-vaikeklassile/main/
+1. `VAJA_TEADA_sammud_nr_X_ja_Y.docx`
+2. `Harjutusülesanded_samm_X.docx`
+3. `Harjutusülesanded_samm_X_VASTUSTEGA.docx`
+4. `Harjutusülesanded_samm_Y.docx`
+5. `Harjutusülesanded_samm_Y_VASTUSTEGA.docx`
+6. `Tunniteema_samm_X_ja_Y.pptx`
 
-Näiteks SKILL.md:
+Ühe sammu korral tehakse üks teoorialeht, üks harjutusleht, vastustega õpetajaleht ja slaidid (`Tunniteema_samm_X.pptx`). Ülesannete arv ja jaotus järgivad lähtepilti ning malli; kindlat ülesannete arvu ei eeldata.
 
-https://raw.githubusercontent.com/helenapaal-creator/matemaatika-vaikeklassile/main/skills/8kl-vaikeklassile/SKILL.md
+## Oskuse ja juhendfailid
 
-## Alustamiseks vajalik sisend
+- [Oskuse põhijuhis](skills/8kl-vaikeklassile/SKILL.md)
+- [Töövoog ja sisend](skills/8kl-vaikeklassile/references/toovoog.md)
+- [Mallide ja kvaliteedikontrolli nõuded](skills/8kl-vaikeklassile/references/mallid-ja-kvaliteedikontroll.md)
+- [DOCX-näidised](templates/README.md)
 
-Õpetaja esitab:
+## Kasutatavad failid
 
-- sammunumber;
-- sammu pealkiri;
-- lühike kirjeldus või vajalik reegel;
-- vajadusel JPG-foto töövihikust, õpikust või varasemast näidisest;
-- soovitud raskusaste või erisoov, kui see erineb tavalisest.
+Hoidlas olevad dokumendid on olemasolevate tööde **kujundus- ja struktuurinäidised**, mitte tühjad vormid. Oskus peab tegema neist koopiad ning muutma ainult uut tundi puudutavat sisu; allikfaile ei kirjutata üle.
 
-Kui sammunumber, pealkiri või sisu puudub, küsib oskus puuduva info enne ülesannete koostamist. Ära eelda ega mõtle välja õpiku sammunumbreid või reegleid.
+- [Teoorialehe näidis, sammud 37 ja 38](templates/VAJA_TEADA_sammud_nr_37_ja_38.docx)
+- [Õpilase harjutuslehe näidis, samm 37](templates/Harjutusülesanded_samm_37.docx)
+- [Vastustega õpetajalehe näidis, samm 37](templates/Harjutusülesanded_samm_37_VASTUSTEGA.docx)
 
-## Valikuline failide genereerimise skript
+Sammu X ja Y PNG/JPG-pildid lisatakse tavaliselt konkreetse ülesande sisendina. **PPTX-malli ei ole praegu hoidlas**; slaidide kujunduse säilitamiseks tuleb see enne slaidide koostamist vestlusse lisada.
 
-Skript eeldab Pythonit ja paketti `python-docx`. See loob ühe või kahe sammu sisendist DOCX-failid. Tavalise kahe sammu korral on väljundis viis faili.
+## Sisend õpetajalt
 
-```bash
-pip install -r requirements.txt
-python scripts/generate_materials.py --input examples/sample_input.json --output-dir valjund
-```
+Iga sammu kohta anna sammunumber, sammu nimi ja kirjeldus; valem lisa, kui see on asjakohane. Soovi korral lisa X.PNG ja Y.PNG ülesannete sisu ning struktuuri näidetena. Kui kohustuslik teave puudub, küsib oskus ainult selle puuduva teabe.
 
-Skript kasutab näidisandmeid ainult vormingu demonstreerimiseks. Õpetaja tegelik sammuteema ja näidisülesanded tuleb asendada sobiva sisendiga.
+## Tulemuste sarnasus
 
-## Tähtis kasutuspiir
-
-See hoidla jagab oskuse juhiseid ja materjale. README või GitHubi aadressi saatmine ei tähenda, et oskus on teise inimese ChatGPT kontole paigaldatud. Kui ChatGPT ei saa hoidla faile vestluses avada, laadib kasutaja need alla ja lisab vestlusse või installib oskuse oma kontol, kui see võimalus on olemas.
+Oskus kirjeldab soovitud töövoogu, kuid ei taga teises ChatGPT kontos algse agendiga identseid vastuseid. Tulemused sõltuvad ka sellest, kas vestluses on mallid ja näidispildid avatud ning kas kasutaja ChatGPT võimaldab DOCX- ja PPTX-failide loomist.
