@@ -33,7 +33,7 @@ ChatGPT saab juhiseid rakendada selles vestluses, kui ta pääseb avalikele GitH
 
 ## Kuidas sisendit anda
 
-Õpetaja ei pea prompti Wordis ette valmistama ega väljundfailide nimesid ette kirjutama. Vestluses piisab, kui alustada: **„Tahan tunnimaterjale luua.”**
+Õpetaja ei pea prompti Wordis ette valmistama ega väljundfailide nimesid ette kirjutama. Kui oskus on selles vestluses juba aktiveeritud või selle juhised on vestlusesse toodud, piisab alustuseks lausest: **„Tahan tunnimaterjale luua.”** Tavalises uues vestluses kasuta enne ülaltoodud näidisprompti, mis palub ChatGPT-l README ja viidatud oskuse juhised läbi lugeda.
 
 Kui sammude andmeid pole veel antud, küsib oskus ühe küsimuse korraga järgmises järjekorras:
 1. Mis on sammunumber?
