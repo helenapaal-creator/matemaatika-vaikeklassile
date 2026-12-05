@@ -48,9 +48,9 @@ Asenda X ja Y õpetaja antud sammunumbritega. Ühe sammu X puhul loo neli faili:
 
 Hoidla kolm DOCX-faili on valmis materjalid, mida kasutatakse vormi- ja struktuurinäidistena:
 
-- teoorialeht `VAJA_TEADA_sammud_nr_37_ja_38.docx);
-- õpilase tööleht `Harjutusülesanded_samm_37.docx);
-- õpetaja vastustega tööleht `Harjutusülesanded_samm_37_VASTUSTEGA.docx).
+- teoorialeht `VAJA_TEADA_sammud_nr_37_ja_38.docx`;
+- õpilase tööleht `Harjutusülesanded_samm_37.docx`;
+- õpetaja vastustega tööleht `Harjutusülesanded_samm_37_VASTUSTEGA.docx`.
 
 Kasuta sobivat näidist koopiana. Säilita lehe mõõtmed, veerised, fondid, värvid, tabelid, tekstikastid, päised, jalused, kujundid, tühjad kirjutamisalad ja elementide paigutus. Muuda ainult tunni sisu. Ära kopeeri eelmise teema ülesandeid uue teemana; asenda kogu muutuv tekst ja valemid uue sisuga.
 
