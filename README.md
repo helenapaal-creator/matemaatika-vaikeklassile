@@ -10,7 +10,7 @@ https://github.com/helenapaal-creator/matemaatika-vaikeklassile/blob/main/README
 
 Lisa see juhis:
 
-> Loe läbi README, seejärel ava ja loe oskuse SKILL.md, kõik viidatud juhendfailid ning templates-kaustas olevad DOCX-näidised. Rakenda neid selles vestluses oskusena „8. klassi väikeklassi matemaatika tunnimaterjalide koostaja”. Küsi puuduvaid andmeid ühe küsimuse kaupa ning jäta juba vastatud küsimused vahele. Enne materjalide tegemist kontrolli, kas vajalikud PNG/JPG-näidised ja PPTX-mall on vestluses lisatud.
+> Loe läbi README, seejärel ava ja loe oskuse SKILL.md, kõik viidatud juhendfailid ning templates-kaustas olevad DOCX-näidised. Rakenda neid selles vestluses oskusena „8. klassi väikeklassi matemaatika tunnimaterjalide koostaja”. Küsi puuduvaid andmeid ühe küsimuse kaupa ning jäta juba vastatud küsimused vahele. Enne materjalide tegemist kontrolli, kas vajalikud PNG/JPG-näidised on vestluses lisatud.
 
 ChatGPT saab juhiseid rakendada selles vestluses, kui ta pääseb avalikele GitHubi failidele ligi. See ei paigalda oskust püsivalt kasutaja kontole. Kui ChatGPT faile ei ava, laadi need GitHubist alla ja lisa vestlusse.
 
@@ -45,9 +45,8 @@ Kahe sammu X ja Y puhul on väljund kuus faili:
 3. `Harjutusülesanded_samm_X_VASTUSTEGA.docx`
 4. `Harjutusülesanded_samm_Y.docx`
 5. `Harjutusülesanded_samm_Y_VASTUSTEGA.docx`
-6. `Tunniteema_samm_X_ja_Y.pptx`
 
-Ühe sammu korral tehakse üks teoorialeht, üks harjutusleht, vastustega õpetajaleht ja slaidid (`Tunniteema_samm_X.pptx`). Ülesannete arv ja jaotus järgivad lähtepilti ning malli; kindlat ülesannete arvu ei eeldata.
+Ühe sammu korral tehakse üks teoorialeht, üks harjutusleht ja vastustega õpetajaleht. Kahe sammu korral tehakse üks teoorialeht ning kummagi sammu kohta õpilase harjutusleht ja vastustega õpetajaleht. Ülesannete arv ja jaotus järgivad lähtepilti; kindlat ülesannete arvu ei eeldata.
 
 ## Oskuse ja juhendfailid
 
@@ -64,7 +63,7 @@ Hoidlas olevad dokumendid on olemasolevate tööde **kujundus- ja struktuurinäi
 - [Õpilase harjutuslehe näidis, samm 37](templates/Harjutusülesanded_samm_37.docx)
 - [Vastustega õpetajalehe näidis, samm 37](templates/Harjutusülesanded_samm_37_VASTUSTEGA.docx)
 
-Sammu X ja Y PNG/JPG-pildid lisatakse tavaliselt konkreetse ülesande sisendina. **PPTX-malli ei ole praegu hoidlas**; slaidide kujunduse säilitamiseks tuleb see enne slaidide koostamist vestlusse lisada.
+Sammu X ja Y PNG/JPG-pildid lisatakse soovi korral konkreetse ülesande sisendina. Slaidid ei kuulu selle oskuse väljundite hulka.
 
 ## Sisend õpetajalt
 
@@ -72,4 +71,4 @@ Iga sammu kohta anna sammunumber, sammu nimi ja kirjeldus; valem lisa, kui see o
 
 ## Tulemuste sarnasus
 
-Oskus kirjeldab soovitud töövoogu, kuid ei taga teises ChatGPT kontos algse agendiga identseid vastuseid. Tulemused sõltuvad ka sellest, kas vestluses on mallid ja näidispildid avatud ning kas kasutaja ChatGPT võimaldab DOCX- ja PPTX-failide loomist.
+Oskus kirjeldab soovitud töövoogu, kuid ei taga teises ChatGPT kontos algse agendiga identseid vastuseid. Tulemused sõltuvad ka sellest, kas vestluses on DOCX-näidised ja ülesandepildid avatud ning kas kasutaja ChatGPT võimaldab DOCX-failide loomist.

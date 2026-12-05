@@ -40,10 +40,10 @@ Kui mõni kohustuslik osa puudub, küsi ainult puuduva teabe kohta. Ära küsi n
 ## Töövoog
 
 1. Kontrolli kohustuslikku sisendit ja vaata läbi kõik lisatud näidispildid.
-2. Enne kirjutamist kontrolli, millised sobivad DOCX-näidised ja PPTX-mall on saadaval.
+2. Enne kirjutamist kontrolli, millised sobivad DOCX-näidised on saadaval.
 3. Tee mallidest koopiad. Ära muuda ega kirjuta üle hoidlas olevaid näidiseid.
 4. Muuda koopiates ainult tunni muutuvat sisu. Säilita malli kujundus ja struktuur.
-5. Koosta teoorialeht, õpilase harjutusleht, õpetaja vastustega leht ja slaidid vastavalt sammude arvule.
+5. Koosta teoorialeht, õpilase harjutusleht ja õpetaja vastustega leht vastavalt sammude arvule.
 6. Kontrolli matemaatika, sisu, failinimed, lehekülgede arv ning malli kujunduse säilimine.
 7. Anna kõik väljundfailid kasutajale allalaadimiseks.
 
@@ -56,9 +56,8 @@ Kahe sammu X ja Y puhul loo kuus faili:
 - `Harjutusülesanded_samm_X_VASTUSTEGA.docx`
 - `Harjutusülesanded_samm_Y.docx`
 - `Harjutusülesanded_samm_Y_VASTUSTEGA.docx`
-- `Tunniteema_samm_X_ja_Y.pptx`
 
-Asenda X ja Y õpetaja antud sammunumbritega. Ühe sammu X puhul loo neli faili: `VAJA_TEADA_samm_nr_X.docx`, `Harjutusülesanded_samm_X.docx`, `Harjutusülesanded_samm_X_VASTUSTEGA.docx` ja `Tunniteema_samm_X.pptx`.
+Asenda X ja Y õpetaja antud sammunumbritega. Ühe sammu X puhul loo kolm faili: `VAJA_TEADA_samm_nr_X.docx`, `Harjutusülesanded_samm_X.docx` ja `Harjutusülesanded_samm_X_VASTUSTEGA.docx`.
 
 ## DOCX-mallide kasutamine
 
@@ -76,12 +75,6 @@ Kasuta sobivat näidist koopiana. Säilita lehe mõõtmed, veerised, fondid, vä
 - Vastused ja lahendused lisatakse õpetaja variandis sinisega.
 - Ülesannete arv ja jaotus järgivad õpetaja juhist ning PNG/JPG-näidist; ära eelda alati 16 ülesannet.
 - Ülesanded järjestatakse lihtsamast keerukamani.
-
-## PPTX-mall
-
-Slaidide koostamiseks kasuta õpetaja antud PPTX-malli koopiat. Säilita slaidide mõõtmed, arv ja järjestus, fondid, värvid, paigutused, tekstikastid, tabelid, kujundid, päised/jalused ning animatsioonid, kui need on mallis olemas. Muuda ainult tunni sisu. Geomeetrilised joonised loo muudetavate kujunditena, mitte tekstikirjeldusena.
-
-PPTX-mall pole praegu hoidlas olemas. Kui see puudub vestlusest, küsi selle lisamist enne slaidide loomist. Ära mõtle uut slaidikujundust asemele, kui õpetaja pole seda eraldi lubanud.
 
 ## Sisu ja keele nõuded
 

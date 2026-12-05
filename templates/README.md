@@ -8,4 +8,4 @@ Need kolm faili on algse agendi väljundmaterjalid sammude 37 ja 38 teemal. Need
 
 Need failid näitavad vormi, mitte uue tunni sisu. Uute ülesannete sisu ja struktuuri määravad õpetaja kirjeldus ja konkreetse sammu PNG/JPG-näidis.
 
-PPTX-malli selles kaustas veel pole. Lisage see enne slaidide loomist, kui tuleb säilitada algse PowerPointi kujundus.
+Slaidid ei kuulu selle oskuse väljundite hulka ning PPTX-malli lisama ei pea.

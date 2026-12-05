@@ -12,11 +12,9 @@ Säilita:
 - kujundid, joonised, valemite stiil ja kirjutamisruum;
 - õpilase ja õpetaja lehe vastav struktuur.
 
-## PPTX-mall
+## Väljundi ulatus
 
-Kasuta originaalse PPTX-malli koopiat. Säilita selle lehe/ekraani mõõtmed, slaidide arv ja järjestus, kujundused, fondid, värvid, kujundid, tekstikastid, tabelid, joondus ja paigutus. Muuda ainult muutuva tunni sisu. Geomeetrilised kujundid peavad jääma redigeeritavaks.
-
-Kui PPTX-malli pole, küsi see enne slaidide loomist. Ära asenda seda oma kujundusega ilma õpetaja loata.
+Väljundiks on DOCX-teoorialeht, õpilase harjutusleht ja õpetaja vastustega leht. Ära küsi PPTX-malli ega koosta slaide.
 
 ## Matemaatiline ja pedagoogiline kontroll
 
@@ -34,6 +32,5 @@ Kui PPTX-malli pole, küsi see enne slaidide loomist. Ära asenda seda oma kujun
 - Teoorialeht on ühepoolne A4.
 - Harjutusleht ja vastustega leht on kahepoolsed A4.
 - Lehekülgede arv ja paigutus ei ole muutunud.
-- PPTX avaneb, slaidide arv on malli järgi ning sisu ei ulatu tekstikastidest välja.
 - Puuduvad kärbitud tekstid, kattuvad kujundid, katkenud valemid ega soovimatud tühjad leheküljed.
 - Originaalmallid on muutmata kujul alles.

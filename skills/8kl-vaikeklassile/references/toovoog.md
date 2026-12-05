@@ -20,17 +20,15 @@ Kui õpetaja annab alguses mitu vastust või täiskirjelduse, jäta need küsimu
 3. `Harjutusülesanded_samm_X_VASTUSTEGA.docx`
 4. `Harjutusülesanded_samm_Y.docx`
 5. `Harjutusülesanded_samm_Y_VASTUSTEGA.docx`
-6. `Tunniteema_samm_X_ja_Y.pptx`
 
 ## Ühe sammu väljund
 
 1. `VAJA_TEADA_samm_nr_X.docx`
 2. `Harjutusülesanded_samm_X.docx`
 3. `Harjutusülesanded_samm_X_VASTUSTEGA.docx`
-4. `Tunniteema_samm_X.pptx`
 
 ## Mallide valimine
 
-DOCX-i jaoks kasuta hoidla kolme näidist sobivas rollis. Need on olemasolevad materjalid, mitte tühjad mallid; loo enne muutmist koopia. PPTX-mall tuleb õpetajalt eraldi saada, kui seda pole vestlusse lisatud. Slaidide loomist ei saa kujunduse säilimise nõuet täites lõpetada ilma PPTX-mallita.
+DOCX-i jaoks kasuta hoidla kolme näidist sobivas rollis. Need on olemasolevad materjalid, mitte tühjad mallid; loo enne muutmist koopia. Slaidid ei kuulu väljundisse ning PPTX-malli pole vaja küsida.
 
 Näidispildid võivad olla konkreetse ülesande sisend, mitte püsiv osa hoidlast. Kasuta X-pilti sammu X ja Y-pilti sammu Y jaoks. Kui pilte pole, võib ülesanded ise luua õpetaja kirjelduse järgi, kuid ära teeskle, et ülesanded lähtuvad pildist.
