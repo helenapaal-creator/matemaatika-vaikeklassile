@@ -38,7 +38,7 @@ Näiteks:
 
 Oskus aitab 8. klassi matemaatika väikeklassi õpetajal luua eesti keeles HEV-õpilastele sobivaid tunnimaterjale. Korraga käsitletakse üht uut teadmist või oskust.
 
-Kahe sammu X ja Y puhul on väljund kuus faili:
+Kahe sammu X ja Y puhul on väljund viis faili:
 
 1. `VAJA_TEADA_sammud_nr_X_ja_Y.docx`
 2. `Harjutusülesanded_samm_X.docx`

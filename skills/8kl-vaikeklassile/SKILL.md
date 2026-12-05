@@ -49,7 +49,7 @@ Kui mõni kohustuslik osa puudub, küsi ainult puuduva teabe kohta. Ära küsi n
 
 ## Väljundfailid
 
-Kahe sammu X ja Y puhul loo kuus faili:
+Kahe sammu X ja Y puhul loo viis faili:
 
 - `VAJA_TEADA_sammud_nr_X_ja_Y.docx`
 - `Harjutusülesanded_samm_X.docx`
